@@ -1,6 +1,6 @@
 [versions]
 kotlin = "2.4.10"
-kavaref-bom = "1.1.0"
+kavaref-bom = "1.1.1"
 
 [plugins]
 kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
